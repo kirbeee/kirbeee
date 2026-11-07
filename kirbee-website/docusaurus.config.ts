@@ -10,7 +10,7 @@ const config: Config = {
     favicon: 'img/favicon.ico',
 
     // GitHub pages deployment config.
-    url: 'https://seanlinlog.com',
+    url: 'https://www.seanlinlog.com',
     baseUrl: '/',
     organizationName: 'kirbeee', // Usually your GitHub org/user name.
     projectName: 'kirbeee', // Usually your repo name.
@@ -115,7 +115,6 @@ const config: Config = {
 
             // Optional: Replace parts of the item URLs from Algolia. Useful when using the same search index for multiple deployments using a different baseUrl. You can use regexp or string in the `from` param. For example: localhost:3000 vs myCompany.com/docs
             // Optional: Algolia search parameters
-            searchParameters: {},
 
             // Optional: path for search page that enabled by default (`false` to disable it)
             searchPagePath: 'search',
