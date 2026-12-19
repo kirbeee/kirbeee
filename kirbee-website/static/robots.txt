@@ -1,1 +1,6 @@
-Disallow:
+User-agent: *
+Allow: /
+
+Sitemap: https://www.seanlinlog.com/sitemap.xml
+Sitemap: https://www.seanlinlog.com/zh-TW/sitemap.xml
+Sitemap: https://www.seanlinlog.com/ja-JP/sitemap.xml

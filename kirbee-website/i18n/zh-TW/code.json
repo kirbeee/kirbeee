@@ -482,7 +482,28 @@
     "description": "When the image fails to load for unknown error"
   },
   "homepage.title": {
-    "message": "✨歡迎你來到！ Sean 的部落格！✨"
+    "message": "林綦祥（Sean Lin）｜軟體工程筆記與個人部落格"
+  },
+  "homepage.cv": {
+    "message": "林綦祥的軟體工程師履歷"
+  },
+  "homepage.cv.description": {
+    "message": "查看我在 ZK Software 的測試經驗、東海大學選課系統專題與 AWS 證照。"
+  },
+  "homepage.docs": {
+    "message": "技術筆記"
+  },
+  "homepage.docs.description": {
+    "message": "整理學習軟體工程與機器學習時的筆記。"
+  },
+  "homepage.blog": {
+    "message": "部落格"
+  },
+  "homepage.blog.description": {
+    "message": "記錄寫程式、日本生活與旅行的故事。"
+  },
+  "homepage.more": {
+    "message": "閱讀更多"
   },
   "theme.IconExternalLink.ariaLabel": {
     "message": "(opens in new tab)",

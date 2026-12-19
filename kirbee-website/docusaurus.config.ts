@@ -6,7 +6,7 @@ import 'dotenv/config'
 
 const config: Config = {
     title: 'Sean Space',
-    tagline: 'Computer Science student at the University, sharing my thoughts and projects',
+    tagline: '林綦祥 (Sean Lin) | Software engineering notes and projects',
     favicon: 'img/favicon.ico',
 
     // GitHub pages deployment config.
@@ -76,7 +76,7 @@ const config: Config = {
                     createSitemapItems: async (params) => {
                         const {defaultCreateSitemapItems, ...rest} = params;
                         const items = await defaultCreateSitemapItems(rest);
-                        return items.filter((item) => !item.url.includes('/page/'));
+                        return items.filter((item) => !item.url.includes('/page/') && !item.url.endsWith('/search'));
                     },
                 },
             } satisfies Preset.Options,
@@ -98,7 +98,6 @@ const config: Config = {
 
     themeConfig: {
         // TODO: Add my own logo
-        image: 'img/docusaurus-social-card.jpg',
         metadata: [
             {name: 'keywords', content: 'computer science, blog'},
         ],
@@ -129,6 +128,7 @@ const config: Config = {
                 src: 'img/logo.svg',
             },
             items: [
+                {to: '/cv', label: 'CV', position: 'left'},
                 {to: '/docs', label: 'Docs', position: 'left'},
                 {to: '/blog', label: 'Blog', position: 'left'},
                 {
