@@ -1,4 +1,6 @@
-## Hi there 👋 My name is Sean! Nice to meet you
+## Hi, I’m Sean Lin (林綦祥, Chi-Shiang Lin) 👋
+
+[Software engineering CV](https://www.seanlinlog.com/cv) · [中文履歷](https://www.seanlinlog.com/zh-TW/cv) · [Blog](https://www.seanlinlog.com/blog)
 
 <p align="center"> 
   <img height="180" style="vertical-align:top;" src="https://kirbeee-ejft.vercel.app/api?username=kirbeee" alt="Sean's GitHub status" />

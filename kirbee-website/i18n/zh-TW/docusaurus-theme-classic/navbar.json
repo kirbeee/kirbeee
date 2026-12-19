@@ -1,4 +1,5 @@
 {
+  "item.label.CV": {"message": "個人履歷"},
   "logo.alt": {
     "message": "我的網站標誌",
     "description": "The alt text of navbar logo"

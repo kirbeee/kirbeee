@@ -442,7 +442,28 @@
     "description": "The title of the tag list page"
   },
   "homepage.title": {
-    "message": "✨りんりんのスーベスへようこそ！✨"
+    "message": "Sean Lin（林綦祥）｜技術ノートとブログ"
+  },
+  "homepage.cv": {
+    "message": "Sean Lin の履歴書"
+  },
+  "homepage.cv.description": {
+    "message": "ZK Software でのテスト経験、卒業プロジェクト、AWS 認定資格を紹介します。"
+  },
+  "homepage.docs": {
+    "message": "技術ノート"
+  },
+  "homepage.docs.description": {
+    "message": "ソフトウェア工学と機械学習の学習記録です。"
+  },
+  "homepage.blog": {
+    "message": "ブログ"
+  },
+  "homepage.blog.description": {
+    "message": "開発、日本での生活、旅について書いています。"
+  },
+  "homepage.more": {
+    "message": "詳しく見る"
   },
   "theme.colorToggle.ariaLabel.mode.system": {
     "message": "システムモード",
